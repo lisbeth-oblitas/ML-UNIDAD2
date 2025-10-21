@@ -1,0 +1,16 @@
+# ML/examen/data.yaml
+path: .
+train: dataFact/train/images
+val: dataFact/valid/images
+test: dataFact/test/images   # si no tienes test, puedes borrar esta línea
+
+names:
+  0: cliente
+  1: codigo_QR
+  2: comprobante
+  3: detalle
+  4: empresa
+  5: fecha
+  6: logo
+  7: ruc
+  8: totales
